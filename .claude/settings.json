@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(blender:*)",
+      "Bash(xvfb-run:*)",
+      "Bash(claude mcp add:*)"
+    ]
+  }
+}
